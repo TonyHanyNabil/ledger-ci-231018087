@@ -43,4 +43,3 @@ cat <<REPORT
 - High-Value (> $HIGH_VALUE_LIMIT): $high_value_count
 - Total Amount: $total_amount
 REPORT
-CARD_NUMBER=4111-2222-3333-4444
